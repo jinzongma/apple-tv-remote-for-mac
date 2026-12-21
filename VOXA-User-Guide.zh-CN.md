@@ -16,7 +16,7 @@ Voice Pro（付费功能）可以把遥控器的麦克风直接当作 Mac 的麦
 
 ## 安装
 
-1. 从 [Releases](https://github.com/jinzongma/apple-tv-remote-for-mac/releases/latest) 下载 `VOXA-2.3.0-Build102.dmg`。
+1. 从 [Releases](https://github.com/jinzongma/apple-tv-remote-for-mac/releases/latest) 下载 `VOXA-2.3.0-Build104.dmg`。
 2. 双击打开 DMG。
 3. 将 `Voxa.app` 拖入右侧的“应用程序”文件夹。
 4. 在 Finder 中打开“应用程序”，然后双击 `Voxa.app`。
@@ -96,7 +96,7 @@ E1 需要处于外接模式。VOXA 使用 E1 的左键（标记键）、右键�
 
 ### 更新后提示「语音服务需要更新」
 
-点「更新」，输入一次电脑密码即可。如果点了「稍后」，以后可以在「设备设置 → 语音」里点「启用」完成更新。
+点「更新」，输入一次电脑密码即可。如果点了「稍后」，以后在 Voice Pro 页点「修复」完成更新（「设备设置」最上面也会提醒）。
 
 ### 换到新电脑（Voice Pro）
 
@@ -108,9 +108,9 @@ E1 需要处于外接模式。VOXA 使用 E1 的左键（标记键）、右键�
 
 ## 版本信息
 
-- 当前版本：**VOXA 2.3.0（Build 102）**
+- 当前版本：**VOXA 2.3.0（Build 104）**
 - 安装包：Developer ID 签名并通过 Apple 公证
-- SHA-256：`0398ff7a24bab358101219ff8efe01007b172b2245c2f66a3343cef1f98ea344`
+- SHA-256：`a834b17396febd4150400b629dadf66dc9828c6d48db81da3bba0fc9e9b8a2a6`
 
 ## 联系方式
 

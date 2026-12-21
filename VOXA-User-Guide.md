@@ -16,7 +16,7 @@ Voice Pro (paid) lets you use the remote's microphone directly as a microphone i
 
 ## Installation
 
-1. Download `VOXA-2.3.0-Build102.dmg` from [Releases](https://github.com/jinzongma/apple-tv-remote-for-mac/releases/latest).
+1. Download `VOXA-2.3.0-Build104.dmg` from [Releases](https://github.com/jinzongma/apple-tv-remote-for-mac/releases/latest).
 2. Double-click the DMG to open it.
 3. Drag `Voxa.app` into the Applications folder shown on the right.
 4. Open Applications in Finder and double-click `Voxa.app`.
@@ -98,7 +98,7 @@ In macOS System Settings → Bluetooth, confirm that the remote is paired and sh
 
 ### "Voice service needs an update" After Updating
 
-Click Update and enter your Mac password once. If you clicked Later, open Device Settings and click Enable in the Voice card to finish the update.
+Click Update and enter your Mac password once. If you clicked Later, open the Voice Pro page and click Fix to finish the update (Device Settings also shows a reminder at the top).
 
 ### Moving to a new Mac (Voice Pro)
 
@@ -110,9 +110,9 @@ No iCloud Keychain? Email us and we'll move it for you.
 
 ## Version Information
 
-- Current version: **VOXA 2.3.0 (Build 102)**
+- Current version: **VOXA 2.3.0 (Build 104)**
 - Installer: Developer ID signed and notarized by Apple
-- SHA-256: `0398ff7a24bab358101219ff8efe01007b172b2245c2f66a3343cef1f98ea344`
+- SHA-256: `a834b17396febd4150400b629dadf66dc9828c6d48db81da3bba0fc9e9b8a2a6`
 
 ## Contact
 

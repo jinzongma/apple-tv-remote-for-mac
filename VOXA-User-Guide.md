@@ -16,7 +16,7 @@ Voice Pro (paid) lets you use the remote's microphone directly as a microphone i
 
 ## Installation
 
-1. Download `VOXA-2.3.0-Build104.dmg` from [Releases](https://github.com/jinzongma/apple-tv-remote-for-mac/releases/latest).
+1. Download `VOXA-2.3.0-Build110.dmg` from [Releases](https://github.com/jinzongma/apple-tv-remote-for-mac/releases/latest).
 2. Double-click the DMG to open it.
 3. Drag `Voxa.app` into the Applications folder shown on the right.
 4. Open Applications in Finder and double-click `Voxa.app`.
@@ -28,7 +28,7 @@ Voice Pro (paid) lets you use the remote's microphone directly as a microphone i
 3. In macOS System Settings → Bluetooth, confirm that your remote is connected.
 4. If you are not using a Siri Remote, pick your remote under Device Settings → Remote → Model (see the next section).
 5. Open Mapping in VOXA, select a remote button, and configure its action.
-6. To use different mappings by app, add apps under Scenes and enable automatic switching.
+6. To use different mappings by app, click Add Scene on the Scenes page, choose an app, and turn its switch on.
 
 ## Choosing Your Remote
 
@@ -78,7 +78,7 @@ Not sure how to set something up (for example, using Doubao or Typeless dictatio
 1. In VOXA, open Device Settings and click Copy Guide in Ask an AI Assistant at the top, or copy all of [VOXA-AI-Guide.md](./VOXA-AI-Guide.md).
 2. Paste it into ChatGPT, Claude, Doubao or another assistant, then ask your question, such as "I use Typeless; how should I set up the Siri button?"
 
-It can also write a scene preset file for you; import it in VOXA under Scenes → Import Preset.
+It can also write a scene preset file for you; import it in VOXA under Scenes → Add Scene → Import Preset.
 
 ## Troubleshooting
 
@@ -110,9 +110,9 @@ No iCloud Keychain? Email us and we'll move it for you.
 
 ## Version Information
 
-- Current version: **VOXA 2.3.0 (Build 104)**
+- Current version: **VOXA 2.3.0 (Build 110)**
 - Installer: Developer ID signed and notarized by Apple
-- SHA-256: `a834b17396febd4150400b629dadf66dc9828c6d48db81da3bba0fc9e9b8a2a6`
+- SHA-256: `b3b15b50115599025a8755b3167e6a8ca123566ce56d64a4a4735f6e6ecb472a`
 
 ## Contact
 

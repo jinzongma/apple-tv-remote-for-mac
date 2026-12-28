@@ -16,7 +16,7 @@ Voice Pro（付费功能）可以把遥控器的麦克风直接当作 Mac 的麦
 
 ## 安装
 
-1. 从 [Releases](https://github.com/jinzongma/apple-tv-remote-for-mac/releases/latest) 下载 `VOXA-2.3.0-Build104.dmg`。
+1. 从 [Releases](https://github.com/jinzongma/apple-tv-remote-for-mac/releases/latest) 下载 `VOXA-2.3.0-Build110.dmg`。
 2. 双击打开 DMG。
 3. 将 `Voxa.app` 拖入右侧的“应用程序”文件夹。
 4. 在 Finder 中打开“应用程序”，然后双击 `Voxa.app`。
@@ -28,7 +28,7 @@ Voice Pro（付费功能）可以把遥控器的麦克风直接当作 Mac 的麦
 3. 在 macOS“系统设置 → 蓝牙”中确认遥控器已连接。
 4. 用的不是 Siri Remote 时，在 VOXA「设备设置 → 遥控器」的「型号」里选你的遥控器（见下一节）。
 5. 在 VOXA 的“映射”页面中选择遥控器按键并设置对应操作。
-6. 如需按 App 使用不同映射，请在“场景”页面添加应用并启用自动切换。
+6. 如需按 App 使用不同映射，请在“场景”页面点“添加场景”选择应用，并打开它的开关。
 
 ## 选择遥控器
 
@@ -76,7 +76,7 @@ E1 需要处于外接模式。VOXA 使用 E1 的左键（标记键）、右键�
 1. 在 VOXA「设备设置」最上面的「问 AI 助手」点「复制说明」，或者复制 [VOXA-AI-Guide.md](./VOXA-AI-Guide.md) 的全部内容。
 2. 粘贴给豆包、ChatGPT、Claude 等，再问你的问题，比如「我用豆包输入法，Siri 键怎么设」。
 
-它还可以按你的要求写一个场景预设文件，在 VOXA「场景 → 导入预设」导入就能用。
+它还可以按你的要求写一个场景预设文件，在 VOXA「场景 → 添加场景 → 导入预设」导入就能用。
 
 ## 常见问题
 
@@ -108,9 +108,9 @@ E1 需要处于外接模式。VOXA 使用 E1 的左键（标记键）、右键�
 
 ## 版本信息
 
-- 当前版本：**VOXA 2.3.0（Build 104）**
+- 当前版本：**VOXA 2.3.0（Build 110）**
 - 安装包：Developer ID 签名并通过 Apple 公证
-- SHA-256：`a834b17396febd4150400b629dadf66dc9828c6d48db81da3bba0fc9e9b8a2a6`
+- SHA-256：`b3b15b50115599025a8755b3167e6a8ca123566ce56d64a4a4735f6e6ecb472a`
 
 ## 联系方式
 
